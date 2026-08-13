@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://t6e0a6hroljq"]
+
+[ext_resource type="PackedScene" uid="uid://d4l6igvusqtfi" path="res://models/TheSkyRiper.blend" id="1_3fcjx"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3fcjx"]
+radius = 14.563477
+height = 29.126953
+
+[node name="TheSkyRiper" unique_id=1318140720 instance=ExtResource("1_3fcjx")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Cube" parent_id_path=PackedInt32Array(790871470) index="0" unique_id=1251508395]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube/StaticBody3D" index="0" unique_id=713039624]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15073824, 1.0500641, -0.44172966)
+shape = SubResource("CapsuleShape3D_3fcjx")

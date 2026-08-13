@@ -1,0 +1,40 @@
+[gd_resource type="Environment" format=3 uid="uid://jvmpkdwaeaq"]
+
+[ext_resource type="Texture2D" uid="uid://cb7sdk1i5rx04" path="res://sprites/skybox.png" id="1_u3n42"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_fjheq"]
+panorama = ExtResource("1_u3n42")
+energy_multiplier = 0.5
+
+[sub_resource type="Sky" id="Sky_7bk1c"]
+sky_material = SubResource("PanoramaSkyMaterial_fjheq")
+
+[resource]
+background_mode = 2
+background_color = Color(0.360784, 0.392157, 0.462745, 1)
+sky = SubResource("Sky_7bk1c")
+ambient_light_source = 2
+ambient_light_color = Color(0.662745, 0.694118, 0.772549, 1)
+tonemap_mode = 2
+ssao_enabled = true
+ssao_radius = 0.01
+ssao_intensity = 0.0
+ssao_power = 5.0
+ssao_detail = 5.0
+ssao_horizon = 1.0
+ssao_sharpness = 1.0
+ssao_light_affect = 1.0
+ssao_ao_channel_affect = 1.0
+glow_enabled = true
+glow_levels/1 = 10.95
+glow_levels/2 = 16.0
+glow_levels/3 = 16.0
+glow_levels/4 = 16.0
+glow_levels/6 = 16.0
+glow_intensity = 0.0
+glow_strength = 2.0
+glow_bloom = 1.0
+glow_hdr_threshold = 4.0
+glow_hdr_scale = 0.0
+glow_hdr_luminance_cap = 256.0
+glow_map_strength = 0.0

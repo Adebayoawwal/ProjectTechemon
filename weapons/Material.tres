@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://doxl8l3jx6frh"]
+
+[ext_resource type="Texture2D" uid="uid://g4t4t0v2dk2y" path="res://weapons/Texture/01KF03ZBT4YWS24N3J5SM25CBD.jpg" id="1_oga7t"]
+
+[resource]
+resource_name = "Material"
+cull_mode = 2
+albedo_texture = ExtResource("1_oga7t")
+roughness = 0.5
